@@ -25,8 +25,8 @@
     {{ $thumbnail = . | fingerprint "md5" }}
 {{ end }}
 
-{{/* 짧은 설명: 커스텀 프론트매터 */}}
-{{ $shortDesc := $item.Params.short_description }}
+{{/* 짧은 설명: 커스텀 프론트매터 (출간일지 목록에서는 표시하지 않음) */}}
+{{ $shortDesc := $item.Params.short_description | and (ne $item.Section "journal") }}
 
 {{/* 출간 예정일: 커스텀 프론트매터 */}}
 {{ $publishDate := $item.Params.publish_date }}
