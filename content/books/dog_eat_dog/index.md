@@ -6,6 +6,7 @@ description: "남아공 소설가 닉 믈롱고의 장편 데뷔작 《은조마
 publish_date: 2026-12-18
 series: ["남아공 현대문학"]
 authors: ["닉 믈롱고"]
+aliases: ["/upcoming/dog_eat_dog/"] # 출간예정에서 출간도서로 옮김: 예전 주소는 새 주소로 넘겨줌
 book:
   name: "은조마네의 구구도생"
   alternate_name: "Dog Eat Dog"
