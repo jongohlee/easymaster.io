@@ -39,11 +39,11 @@ disable_sections = true
         <p class="mb-3 mb-md-0" id="home-news-label">새소식</p>
     </div>
     <div class="col">
-        <h2 class="fw-bold h2 font-ridibatang mt-0 text-start">《은조마네의 구구도생》 <a href="https://product.kyobobook.co.kr/detail/S000222142337" target="_blank">예약판매</a> 시작</h2>
+        <h2 class="fw-bold h2 font-ridibatang mt-0 text-start">《은조마네의 구구도생》 출간</h2>
         <div class="align-items-start d-flex gap-4">
             <a class="flex-shrink-0" href="/books/dog_eat_dog/"><img alt="은조마네의 구구도생 표지" id="home-news-thumb" src="/books/dog_eat_dog/thumbnail.jpg"></a>
             <p class="lead mb-0 font-ridibatang text-start" style="font-size: 1.1rem !important;">
-            이지마스터의 첫 번째 책 《은조마네의 구구도생》 예약판매가 시작되었습니다.<br>
+            이지마스터의 첫 번째 책 《은조마네의 구구도생》 이 출간되었습니다. 아래 판매처에서 구매할 수 있습니다..<br>
             <a href="https://product.kyobobook.co.kr/detail/S000222142337" target="_blank">교보문고</a><br>
             <a href="https://www.yes24.com/product/goods/203590253" target="_blank">예스24</a><br>
             <a href="https://www.aladin.co.kr/shop/wproduct.aspx?ItemId=408962591" target="_blank">알라딘</a>
