@@ -18,7 +18,7 @@ book:
 ---
 
 <aside aria-label="도서 구매" id="preorder-box">
-<p class="preorder-title">도서 구매</p>
+<p class="preorder-title">구매하기</p>
 <a href="https://product.kyobobook.co.kr/detail/S000222142337" rel="noopener" target="_blank">교보문고</a>
 <a href="https://www.yes24.com/product/goods/203590253" rel="noopener" target="_blank">예스24</a>
 <a href="https://www.aladin.co.kr/shop/wproduct.aspx?ItemId=408962591" rel="noopener" target="_blank">알라딘</a>
