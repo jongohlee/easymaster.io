@@ -1,0 +1,13 @@
+{{/* 도서 구매처 링크 박스. 링크는 책 페이지 머리말의 book.stores 한 곳에서 관리하고, 여러 페이지에서 {{< buy-links >}} 로 넣음.
+     다른 책은 {{< buy-links "/books/책폴더" >}} 처럼 책 페이지 경로를 넘김 (기본값: 은조마네의 구구도생) */}}
+{{ $path := .Get 0 | default "/books/dog_eat_dog" }}
+{{ $book := site.GetPage $path }}
+{{ if not $book }}
+    {{ errorf "buy-links: 책 페이지 %q 를 찾을 수 없음 (%s)" $path .Position }}
+{{ end }}
+{{ with $book.Params.book.stores }}
+<aside aria-label="도서 구매" id="preorder-box">
+<p class="preorder-title">도서 구매</p>
+{{ range . }}<a href="{{ .url }}" rel="noopener" target="_blank">{{ .name }}</a>
+{{ end }}</aside>
+{{ end }}

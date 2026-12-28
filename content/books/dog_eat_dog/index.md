@@ -15,14 +15,16 @@ book:
   publisher: "이지마스터"
   in_language: "ko"
   isbn: "9791122229202" # 979-11-222292-0-2 (부가기호 03890은 ISBN이 아니므로 제외)
+  stores: # 구매처 링크: 이 책 페이지와 모든 출간 일지의 {{< buy-links >}} 박스에 함께 쓰임
+    - name: "교보문고"
+      url: "https://product.kyobobook.co.kr/detail/S000222142337"
+    - name: "예스24"
+      url: "https://www.yes24.com/product/goods/203590253"
+    - name: "알라딘"
+      url: "https://www.aladin.co.kr/shop/wproduct.aspx?ItemId=408962591"
 ---
 
-<aside aria-label="도서 구매" id="preorder-box">
-<p class="preorder-title">도서 구매</p>
-<a href="https://product.kyobobook.co.kr/detail/S000222142337" rel="noopener" target="_blank">교보문고</a>
-<a href="https://www.yes24.com/product/goods/203590253" rel="noopener" target="_blank">예스24</a>
-<a href="https://www.aladin.co.kr/shop/wproduct.aspx?ItemId=408962591" rel="noopener" target="_blank">알라딘</a>
-</aside>
+{{< buy-links >}}
 
 ## 세상이 바뀌었다. 그런데 삶도 바뀌었을까?
 닉 믈롱고 장편소설 | 남아공 소설 | 윤승희 옮김

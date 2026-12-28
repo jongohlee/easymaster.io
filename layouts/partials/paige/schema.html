@@ -74,7 +74,8 @@
     {{ $published := cond (and (not $page.PublishDate.IsZero) (ne $page.Date $page.PublishDate)) $page.PublishDate false }}
     {{ $schema := newScratch }}
     {{ $section := $page.CurrentSection.Title | markdownify | plainify | htmlUnescape }}
-    {{ $summary := $page.Summary | markdownify | plainify | htmlUnescape | chomp }}
+    {{/* 본문 맨 앞의 구매 링크 박스(buy-links 단축코드)는 요약에서 뺌 */}}
+    {{ $summary := $page.Summary | replaceRE `(?s)<aside[^>]*id="preorder-box".*?</aside>` "" | markdownify | plainify | htmlUnescape | chomp }}
     {{ $time := printf "PT%dM" $page.ReadingTime }}
     {{ $title := $page.Title | markdownify | plainify | htmlUnescape }}
     {{ $videos := $page.Params.videos | default slice }}

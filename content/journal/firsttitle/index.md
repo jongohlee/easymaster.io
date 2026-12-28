@@ -6,6 +6,8 @@ description: "닉 믈롱고의 장편소설 《Dog Eat Dog》 한국어판을 �
 weight: 23
 ---
 
+{{< buy-links >}}
+
 닉 믈롱고의 장편소설 《Dog Eat Dog》 한국어판을 준비하며 남기는 다섯 번째 이야기입니다.
 
 ##  《Dog Eat Dog》은 어떻게 《은조마네의 구구도생》이  되었나

@@ -6,6 +6,8 @@ description: "닉 믈롱고의 장편소설 《Dog Eat Dog》 한국어판을 �
 weight: 20
 ---
 
+{{< buy-links >}}
+
 닉 믈롱고의 장편소설 《Dog Eat Dog》 한국어판을 준비하며 남기는 두 번째 이야기입니다.
 
 ## 남아프리카공화국 소설을 만나다

@@ -6,6 +6,8 @@ description: "닉 믈롱고의 장편소설 《Dog Eat Dog》 한국어판을 �
 weight: 10
 ---
 
+{{< buy-links >}}
+
 닉 믈롱고의 장편소설 《Dog Eat Dog》 한국어판을 준비하며 남기는 첫 번째 이야기입니다.
 
 ## 출판사를 만들기까지

@@ -15,7 +15,8 @@
 {{ $link := $item.RelPermalink }}
 {{ $modified := and $item.PublishDate $item.Lastmod (lt $item.PublishDate $item.Lastmod) }}
 {{ $series := $item.GetTerms "series" | and ($list.Param "paige.subpages.disable_series" | not) }}
-{{ $summary := $item.Summary | markdownify | plainify | htmlUnescape | and ($list.Param "paige.subpages.disable_summary" | not) }}
+{{/* 본문 맨 앞의 구매 링크 박스(buy-links 단축코드)는 요약에서 뺌 */}}
+{{ $summary := $item.Summary | replaceRE `(?s)<aside[^>]*id="preorder-box".*?</aside>` "" | markdownify | plainify | htmlUnescape | and ($list.Param "paige.subpages.disable_summary" | not) }}
 {{ $tags := $item.GetTerms "tags" }}
 {{ $title := $item.LinkTitle | markdownify | plainify | htmlUnescape | and ($list.Param "paige.subpages.disable_title" | not) }}
 
