@@ -1,0 +1,21 @@
+{{/* 모든 페이지 오른쪽 아래의 '맨 위로' 버튼. 조금 스크롤하면 나타나고, 누르면 맨 위로 부드럽게 이동 (스크립트가 없으면 #으로 맨 위 이동) */}}
+<a aria-label="맨 위로" href="#" id="back-to-top" title="맨 위로">
+    <svg aria-hidden="true" fill="none" height="20" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="2.2" viewBox="0 0 24 24" width="20"><path d="M12 19V5M5 12l7-7 7 7"/></svg>
+</a>
+
+<script>
+    (function () {
+        var button = document.getElementById("back-to-top");
+        var toggle = function () {
+            button.classList.toggle("is-visible", window.scrollY > 400);
+        };
+
+        button.addEventListener("click", function (event) {
+            event.preventDefault();
+            window.scrollTo({ top: 0, behavior: "smooth" });
+        });
+
+        window.addEventListener("scroll", toggle, { passive: true });
+        toggle();
+    })();
+</script>
