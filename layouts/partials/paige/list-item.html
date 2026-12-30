@@ -132,7 +132,7 @@
 
                 {{ with $publishDate }}
                     <span class="paige-page-publish-date">
-                        출간 예정일: <time datetime="{{ time.Format `2006-01-02` . }}">{{ time.Format "2006년 1월 2일" . }}</time>
+                        {{ if eq $item.Section "books" }}출간일{{ else }}출간 예정일{{ end }}: <time datetime="{{ time.Format `2006-01-02` . }}">
                     </span>
                 {{ end }}
             </div>
